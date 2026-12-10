@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Gizli bilgiler
+.env
+.env.*
+
+# Sistem
+.DS_Store
+Thumbs.db
